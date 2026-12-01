@@ -47,4 +47,4 @@ rho_const = rho_max;
 rho_approx = Regularisierung2(N,hx,hy,F_sat,V_gemessen-V_rand(satelliten),parameter,M_echt,rho_const);
 
 % Plotten
-plotDichte(rho_approx)
+plotDichte(Ix,Iy,rho_approx)

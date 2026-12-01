@@ -25,7 +25,7 @@ vergleichsloesung_V = zeros(n_knoten,1);                                        
 
 % Sonstiges
 G = 6.67e-11;                                                                   % Gravitationskonstante
-phi = linspace(0,2*pi,50); r = .5+.3*sin(3*phi);                                % Radius vom Winkel abhängig
+phi = linspace(0,2*pi,50); r = .5+.1*sin(4*phi);                                % Radius vom Winkel abhängig
 berandung = r.*[cos(phi); sin(phi)];                                            % Berandung, jede Spalte repräsentiert einen Berandungspunkt
 rho = dichte_aus_berandung(R,N,h,berandung,aktive_zellen,n_zellen);             % Dichte
 
@@ -40,5 +40,4 @@ rho_max = max(rho);                                                             
 
 % Zum Vergleich für die approximierten Gravitationsdaten
 %vergleichsloesung_V = quadratur_vergleichsloesung(R,h,aktive_zellen,aktive_knoten,n_zellen,n_knoten,rho,G);
-
 

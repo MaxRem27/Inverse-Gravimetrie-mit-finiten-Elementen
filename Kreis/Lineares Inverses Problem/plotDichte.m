@@ -3,7 +3,7 @@
 function plotDichte(R,h,rho_approx,aktive_zellen,n_zellen)
 
   % Vorbereitungen
-  figure;
+  %figure;
   hold on;
 
   % Jede Zelle einzeln gepatcht

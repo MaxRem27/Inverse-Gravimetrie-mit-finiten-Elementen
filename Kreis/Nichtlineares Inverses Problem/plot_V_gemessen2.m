@@ -5,7 +5,7 @@ function plot_V_gemessen2(R,V_gemessen,h,aktive_knoten,satelliten)
 
   % Vorbereitungen
   n_satelliten = size(satelliten,1);
-  figure;
+  %figure;
   hold on;
   x = zeros(n_satelliten,1); y = zeros(n_satelliten,1); z = zeros(n_satelliten,1);
 

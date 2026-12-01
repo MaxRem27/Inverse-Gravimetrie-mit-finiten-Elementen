@@ -170,7 +170,7 @@ function rho_approx_temp = Regularisierung2(R,N,h,F_sat,V_sat,parameter,aktive_z
       activate_temp(perm(1:num_act)) = 1;                                       % num_act zufällige Zellen werden aktiviert
 
       % binäre Optimierung, Auswählen der besten Zellen
-      activate_temp = binOptim(n_zellen,100,activate_temp,K,l,num_act,rho_const);
+      activate_temp = binOptim(n_zellen,N^2,activate_temp,K,l,num_act,rho_const);
 
       % Fehler-Funktional für gewählte Zellen
       J = 0.5*rho_const^2*activate_temp'*K*activate_temp - rho_const*activate_temp'*l;

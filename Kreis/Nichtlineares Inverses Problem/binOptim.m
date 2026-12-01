@@ -25,9 +25,7 @@ function activate = binOptim(n_zellen,n_iter,activate,K,l,num_act,rho_const)
         p = inact_index(i);                                                     % Nummer der Zelle, die evtl neu aufgenommen wird
 
         % Berechnung des Fehlers nach Tausch
-        %d = zeros(N^2,1);
-        %d(q) = -1;
-        %d(p) = 1;
+        %d = zeros(N^2,1); d(q) = -1; d(p) = 1;
         dKa = Ka(p) - Ka(q);
         dKd = K(p,p) - K(p,q) - (K(q,p) - K(q,q));
         dl = l(p) - l(q);

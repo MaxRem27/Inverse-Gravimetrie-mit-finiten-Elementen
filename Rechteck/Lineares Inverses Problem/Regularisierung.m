@@ -2,7 +2,7 @@
 
 % Jeder Parameter gehört zu einer Matrix, die im Funktional einen bestimmten Effekt bestraft
 % Regularisierungsmatrizen: H (bestraft große y-Werte), Dx (bestraft Veränderungen in x-Richtung),
-% Dy (bestraft Veränderung in y-Richtung), L (bestraft Krümmung), M(bestraft Konzentration in der Mitte)
+% Dy (bestraft Veränderung in y-Richtung), L (bestraft Krümmung), M (bestraft Konzentration in der Mitte)
 
 % Lösen des LGS mittels projiziertem Gradientenverfahren, um negative Dichten zu verhindern
 % -------------------------------------------------------------------------------------------------

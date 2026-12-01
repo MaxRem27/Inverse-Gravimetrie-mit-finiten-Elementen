@@ -27,7 +27,7 @@ ungenauigkeit = 0.03;                                                           
 % ---------------------------------------------------------------------------------------------------------------------
 
 % Aufbauen der Matrix B und des Teils aus Randterm
-[B,f_rand] = Vorwaertsoperator(N,b,g,E,aktive_zellen,aktive_knoten,n_zellen,n_knoten);
+[B,f_rand] = Vorwaertsoperator(b,g,E,aktive_zellen,aktive_knoten,n_zellen,n_knoten);
 
 % Zusammensetzen des Vorwaertsoperators und damit Berechnung von V
 [F,V_dichte,V_rand] = V_assembly(A,B,f_rand,randknoten,g,rho);

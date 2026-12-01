@@ -134,7 +134,7 @@ function rho_approx_temp = Regularisierung2(N,hx,hy,F_sat,V_sat,parameter,M_echt
       activate_temp(perm(1:num_act)) = 1;
 
       % binäre Optimierung für Auswahl dichtebehafteter Zellen
-      activate_temp = binOptim(N,100,activate_temp,K,l,num_act,rho_const);
+      activate_temp = binOptim(N,N^2,activate_temp,K,l,num_act,rho_const);
 
       % Fehler-Funktional berechnen
       J = 0.5*rho_const^2*activate_temp'*K*activate_temp - rho_const*activate_temp'*l;
